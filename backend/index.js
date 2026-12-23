@@ -936,7 +936,7 @@ app.post('/api/matches/:id/vote', (req, res) => {
 const CRICAPI_KEY = '491b7c88-16e4-428d-b2c9-99b687267947';
 
 // Cricbuzz via RapidAPI (primary source for series and matches)
-const CRICBUZZ_API_KEY = '3c2eeb1734mshfa4037c65f7b196p1afc2bjsn8d7c6446a89e';
+const CRICBUZZ_API_KEY = 'eca662c61cmshb639871baa39f04p16e1e3jsnf50fb18d2fde';
 const CRICBUZZ_API_HOST = 'cricbuzz-cricket.p.rapidapi.com';
 
 // Prefer known-good series IDs when CricAPI returns duplicate names with inconsistent IDs.
